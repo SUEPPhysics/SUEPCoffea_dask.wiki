@@ -1,3 +1,14 @@
+# Status
+| Dataset   | SUEPNano                      | Skim                          |
+|-----------|-------------------------------|-------------------------------|
+| Data 2018 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| Data 2017 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| Data 2016 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| MC 2018   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| MC 2017   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| MC 2016   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+Lists with dataset names are below.
+
 # Data
 We will use all the DoubleMuon datasets. These can be found on the PdmV website: https://pdmv-pages.web.cern.ch/rereco_ul/full_table.html
 ## 2016
@@ -14,21 +25,21 @@ We will use all the DoubleMuon datasets. These can be found on the PdmV website:
 ```
 ## 2017
 *Note: Eras G and H are not included (5 TeV & low PU runs)*
-| Dataset                                          | SUEPNano                    | Skim                        |
-|--------------------------------------------------|-----------------------------|-----------------------------|
-|`/DoubleMuon/Run2017B-UL2017_MiniAODv2-v1/MINIAOD`|<ul><li>- [ ] item1</li></ul>|<ul><li>- [ ] item1</li></ul>|
-|`/DoubleMuon/Run2017C-UL2017_MiniAODv2-v1/MINIAOD`|<ul><li>- [ ] item1</li></ul>|<ul><li>- [ ] item1</li></ul>|
-|`/DoubleMuon/Run2017D-UL2017_MiniAODv2-v1/MINIAOD`|<ul><li>- [ ] item1</li></ul>|<ul><li>- [ ] item1</li></ul>|
-|`/DoubleMuon/Run2017E-UL2017_MiniAODv2-v2/MINIAOD`|<ul><li>- [ ] item1</li></ul>|<ul><li>- [ ] item1</li></ul>|
-|`/DoubleMuon/Run2017F-UL2017_MiniAODv2-v1/MINIAOD`|<ul><li>- [ ] item1</li></ul>|<ul><li>- [ ] item1</li></ul>|
+```
+/DoubleMuon/Run2017B-UL2017_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2017C-UL2017_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2017D-UL2017_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2017E-UL2017_MiniAODv2-v2/MINIAOD
+/DoubleMuon/Run2017F-UL2017_MiniAODv2-v1/MINIAOD
+```
 
 ## 2018
-| Dataset                                          | SUEPNano                    | Skim                        |
-|--------------------------------------------------|-----------------------------|-----------------------------|
-|`/DoubleMuon/Run2018A-UL2018_MiniAODv2-v1/MINIAOD`|<ul><li>- [x] item1</li></ul>|<ul><li>- [x] item1</li></ul>|
-|`/DoubleMuon/Run2018B-UL2018_MiniAODv2-v1/MINIAOD`|<ul><li>- [x] item1</li></ul>|<ul><li>- [x] item1</li></ul>|
-|`/DoubleMuon/Run2018C-UL2018_MiniAODv2-v1/MINIAOD`|<ul><li>- [x] item1</li></ul>|<ul><li>- [x] item1</li></ul>|
-|`/DoubleMuon/Run2018D-UL2018_MiniAODv2-v1/MINIAOD`|<ul><li>- [x] item1</li></ul>|<ul><li>- [x] item1</li></ul>|
+```
+/DoubleMuon/Run2018A-UL2018_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2018B-UL2018_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2018C-UL2018_MiniAODv2-v1/MINIAOD
+/DoubleMuon/Run2018D-UL2018_MiniAODv2-v1/MINIAOD
+```
 
 # MC samples
 We will use the following MC samples: `QCD_Pt`, `DYNJetsToLL`, `TTJets`, `WWZ`, `ZZZ`, `ZZTo4L`, `ttZJets`.
@@ -153,7 +164,7 @@ I couldn't find the MiniAODv2 for 2016. Here are the MiniAODv1:
 /ttZJets_TuneCP5_13TeV_madgraphMLM_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v2/MINIAODSIM
 ```
 ### 2016
-*Note: There are a lot more events available in MiniAODv1 for TTJets. Are those usable?*
+*Note: Many more events are available in MiniAODv1 for TTJets. Are those usable?*
 ```
 /TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v1/MINIAODSIM
 /TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v1/MINIAODSIM
