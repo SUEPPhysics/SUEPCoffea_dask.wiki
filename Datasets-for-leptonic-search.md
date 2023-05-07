@@ -22,12 +22,12 @@ We will use all the DoubleMuon datasets. These can be found on the PdmV website:
 /DoubleMuon/Run2017F-UL2017_MiniAODv2-v1/MINIAOD
 ```
 ## 2018
-```
-/DoubleMuon/Run2018A-UL2018_MiniAODv2-v1/MINIAOD
-/DoubleMuon/Run2018B-UL2018_MiniAODv2-v1/MINIAOD
-/DoubleMuon/Run2018C-UL2018_MiniAODv2-v1/MINIAOD
-/DoubleMuon/Run2018D-UL2018_MiniAODv2-v1/MINIAOD
-```
+| Dataset                                          | SUEPNano | Skim |
+|--------------------------------------------------|----------|------|
+|/DoubleMuon/Run2018A-UL2018_MiniAODv2-v1/MINIAOD  |    x     |      |
+|/DoubleMuon/Run2018B-UL2018_MiniAODv2-v1/MINIAOD  |    x     |      |
+|/DoubleMuon/Run2018C-UL2018_MiniAODv2-v1/MINIAOD  |    x     |      |
+|/DoubleMuon/Run2018D-UL2018_MiniAODv2-v1/MINIAOD  |    x     |      |
 
 # MC samples
 We will use the following MC samples: `QCD_Pt`, `DYNJetsToLL`, `TTJets`, `WWZ`, `ZZZ`, `ZZTo4L`, `ttZJets`.
