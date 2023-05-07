@@ -1,14 +1,39 @@
 # Status
-| Dataset   | SUEPNano                      | Skim                          |
-|-----------|-------------------------------|-------------------------------|
-| Data 2018 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
-| Data 2017 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
-| Data 2016 | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
-| MC 2018   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
-| MC 2017   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
-| MC 2016   | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+## 2018
+| Dataset     | SUEPNano                      | Skim                          |
+|-------------|-------------------------------|-------------------------------|
+| Data        | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| QCD         | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| DYNJetsToLL | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| TTJets      | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| WWZ         | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| ZZTo4L      | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| ZZZ         | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| ttZJets     | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
 
-Lists with dataset names are below.
+## 2017
+| Dataset     | SUEPNano                      | Skim                          |
+|-------------|-------------------------------|-------------------------------|
+| Data        | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| QCD         | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| DYNJetsToLL | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| TTJets      | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| WWZ         | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ZZTo4L      | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ZZZ         | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ttZJets     | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+
+## 2016
+| Dataset     | SUEPNano                      | Skim                          |
+|-------------|-------------------------------|-------------------------------|
+| Data        | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| QCD         | <ul><li>- [x] item1</li></ul> | <ul><li>- [x] item1</li></ul> |
+| DYNJetsToLL | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| TTJets      | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| WWZ         | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ZZTo4L      | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ZZZ         | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
+| ttZJets     | <ul><li>- [ ] item1</li></ul> | <ul><li>- [ ] item1</li></ul> |
 
 # Data
 We will use all the DoubleMuon datasets. These can be found on the PdmV website: https://pdmv-pages.web.cern.ch/rereco_ul/full_table.html
