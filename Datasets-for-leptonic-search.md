@@ -1,6 +1,5 @@
 # Status
 The tables below summarize the status of MC & Data datasets: if the SUEPNano has been produced from the MiniAODv2 and if the events that don't pass the trigger have been skimmed out. The next sections have lists of the MiniAODv2 datasets. Some notes/comments:
-- Many more events are available in MiniAODv1 for TTJets 2016. Are those usable?
 - I couldn't find the MiniAODv2 for DYNJets 2016. Is it okay to use MiniAODv1? Plus, all DYNJets are from the Summer19 campaign.
 
 ## 2018
