@@ -1,7 +1,6 @@
 # Status
 The tables below summarize the status of MC & Data datasets: if the SUEPNano has been produced from the MiniAODv2 and if the events that don't pass the trigger have been skimmed out. The next sections have lists of the MiniAODv2 datasets. Some notes/comments:
 - Many more events are available in MiniAODv1 for TTJets 2016. Are those usable?
-- TTJets 2017 & 2018 have v1 datasets that are sizable. Are those extra usable statistics? 
 - I couldn't find the MiniAODv2 for DYNJets 2016. Is it okay to use MiniAODv1? Plus, all DYNJets are from the Summer19 campaign.
 
 ## 2018
@@ -178,7 +177,6 @@ The exact dataset names are shown below for each year.
 "Other" includes: `TTJets`, `WWZ`, `ZZZ`, `ZZTo4L`, `ttZJets`.
 ### 2018
 ```
-/TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer19UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v1/MINIAODSIM
 /TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
 /WWZ_4F_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1_ext1-v2/MINIAODSIM
 /ZZTo4L_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
@@ -187,7 +185,6 @@ The exact dataset names are shown below for each year.
 ```
 ### 2017
 ```
-/TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer19UL17MiniAODv2-106X_mc2017_realistic_v9-v1/MINIAODSIM
 /TTJets_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v2/MINIAODSIM
 /WWZ_4F_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9_ext1-v2/MINIAODSIM
 /ZZTo4L_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v2/MINIAODSIM
